@@ -1,0 +1,29 @@
+## Installing OQS
+
+## Pre-Installation
+
+Before installing OQS, a decision must be made about the collection mode that should be usesd. OQS offers two different data collection modes: "Classic" and "Centralized"
+
+### Classic
+
+Classic mode acts very similarly to the Query Store feature inside SQL Server 2016 and onward. OQS is activated at the database level i.e. you choose which database should have OQS installed into it. The OQS setup then creates a schema (oqs) and creates the OQS objects to enable data capture and storage. Query runtime statistics are collected for the queries run inside the database where OQS has been installed. Classic mode uses Service Broker to control the data collection and cleansing processes and requires the creation of authentication certificates. 
+
+>The uses of certificates is both a requirement of OQS in classic mode and a security aspect to allow data collection with a minimized permission set.
+
+### Centralized
+
+Centralized mode is ideal for users who wish to have OQS collect query statistics for multiple databases inside one instance, and store the statistics in a central database. This mode offers more flexibility in the collection method and provides a mode which avoids requiring to create new objects inside an existing database (possibly a problem for 3rd party application databases).
+
+The collection methods for centralized mode are: Service Broker for lightweight / minimal administration or SQL Agent (where available) for more active administration / control.
+
+## Installation of OQS
+
+Installing OQS is a simple process. 
+
+1. Open the appropriate installer (classic or centralized) in your favorite T-SQL editor.
+2. Connect to the SQL Server instance where you wish to install OQS.
+3. Run the entire T-SQL code
+4. You're done!
+
+OQS is now installed on your system, but will not actually start to collect data until you are ready. The next step is to ensure the settings are as you desire and then begin data collection.
+
