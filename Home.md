@@ -5,3 +5,5 @@ This is where to find out a little bit more about the inner workings of the OQS 
 [Installation](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Installation)
 
 [Setup](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Setup)
+
+[Reports](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Reports)
