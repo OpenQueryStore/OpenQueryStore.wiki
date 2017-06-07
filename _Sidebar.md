@@ -1,7 +1,8 @@
 # Menu
 * [Home][home]
 * [Installation][installation]
-* OQS usage
+
+# OQS Usage
 * [Reports][reports]
 
 [home]: https://github.com/OpenQueryStore/OpenQueryStore
