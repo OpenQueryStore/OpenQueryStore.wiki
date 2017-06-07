@@ -6,7 +6,7 @@
 * [Setup][setup]
 
 # OQS Usage
-* [Reports][reports]
+* [OQS Dashboard][reports]
 
 [home]: https://github.com/OpenQueryStore/OpenQueryStore
 [installation]: https://github.com/OpenQueryStore/OpenQueryStore/wiki/Installation
