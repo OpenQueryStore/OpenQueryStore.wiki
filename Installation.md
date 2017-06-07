@@ -27,3 +27,12 @@ Installing OQS is a simple process.
 
 OQS is now installed on your system, but will not actually start to collect data until you are ready. The next step is to ensure the settings are as you desire and then begin data collection.
 
+## Importing the OQS Dashboard
+
+The OQS Dashboard can be viewed directly from SSMS.
+
+1. Download the OQS Dashboard .rdl file from the GitHub page and store it on a machine with SSMS installed.
+2. Rightclick on a user database that has the OQS enabled and select "Reports - Custom Reports".
+3. Navigate to the location were you stored the OQS Dashboard .rdl and open it.
+4. The OQS Dashboard should open, if you get a error message make sure the OQS is installed and running on the database.
+
