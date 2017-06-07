@@ -13,4 +13,5 @@ Let's go through the report starting at the top left:
 
 The graphs underneath the “Resource usage overview” all show performance metrics of all queries aggregated over the collection intervals. The area chart shows the minimum and maximum values while the line displays the average value. All of these graphs are based on the performance metrics collected in the last eight hours.
 The resource graphs available are: Worker Time Consumption, Logical Reads & Writes and Elapsed Query Time. 
+
 Finally, the last graph at the bottom right is the “Queries with multiple plans” bar chart. Like the name suggests this chart shows the query IDs of query statements that generated more than one Execution Plan. Since the detection of multi-plan statements is pretty complex we dedicated a separate section with a bit more detail about the process here.
