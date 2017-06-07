@@ -5,5 +5,5 @@
 ** [Reports][reports]
 
 [home]: https://github.com/OpenQueryStore/OpenQueryStore
-[techdocs]: https://github.com/OpenQueryStore/OpenQueryStore/wiki/Installation
+[installation]: https://github.com/OpenQueryStore/OpenQueryStore/wiki/Installation
 [reports]: https://github.com/OpenQueryStore/OpenQueryStore/wiki/Reports
