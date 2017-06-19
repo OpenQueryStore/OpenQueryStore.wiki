@@ -23,11 +23,12 @@ Installing OQS is a simple process.
 1. Open the appropriate installer (classic or centralized) in your favorite T-SQL editor.
 2. Connect to the SQL Server instance where you wish to install OQS.
 3. Launch a new query window and make sure the correct user database in which you want to install OQS is selected.
-4. Run the entire T-SQL code in the Install*.sql file
-4. b) For the classic mode installation, also follow instructions in the ServiceBrokerCertificate.sql file
+4. Run the entire T-SQL code in the Install*.sql file **_For the classic mode installation, also follow instructions in the ServiceBrokerCertificate.sql file_**
 5. You're done!
 
 OQS is now installed on your system, but will not actually start to collect data until you are ready. The next step is to ensure the settings are as you desire and then begin data collection.
+
+Head over to the ["Setup" page](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Setup) for more details on the next steps.
 
 ## Importing the OQS Dashboard
 
