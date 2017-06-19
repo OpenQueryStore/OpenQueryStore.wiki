@@ -19,7 +19,7 @@ The "Command" column stores the data collection stored procedure call. OQS will 
 The "CollectionInterval" column stores the collection interval in seconds. OQS will use this to control the collection interval. 
 > OQS is designed to read this configuration information for each iteration of the collection loop, meaning the configuration can be reconfigured at any time and be used immediately.
 
-### Classic Mode
+## Classic Mode
 
 Classic mode uses Service Broker to control the regular collection of query runtime statistics. The value in the column "CollectionInterval" is directly called inside the Service Broker activation stored procedure "ActivateOQSScheduler". This is the only value that would need to be changed if the default value (60 seconds) is incorrect.
 
@@ -27,9 +27,19 @@ Once the collection interval has been configured to the desired value, data coll
 
 > The logic inside the stored procedure "StartScheduler" allows for the procedure to be called multiple times without adverse effects.
 
-_TODO: auto-activation of data collection with Servicec Broker_
+The opposite of starting collection is stopping it. To deactivate data collection in OQS, you simply run the stored procedure "StopScheduler". This will deactivate the Service Broker queue and data collection will no longer occur.
 
-### Centralized Mode
+### Automating Data Collection with Service Broker
+
+Classic mode uses Service Broker for regular data collection, as this avoids the need to use the SQL Agent (which isn't available in Express Edition). However, we need to ensure that the queue is activated at SQL Server startup. The only way that we know is to use a startup stored procedure. A template for creating and activating this stored procedure can be found in the code file "StartupOQSClassic.sql".
+
+This file creates a simple stored procedure that calls the "StartScheduler" stored procedure inside the database where OQS has been activated. The code file needs modification to fit your environment.
+
+Once the startup procedure has been installed, the OQS data collection will occur whenever SQL Server is started.
+
+> Important note: Startup stored procedures are not run if Traceflag 4022 is activated, or if SQL Server is started in minimal configuration mode, or if "scan for startup procs" option is deactivated via sp_configure
+
+## Centralized Mode
 
 Centralized mode can use either Service Broker (as described above in Classic Mode) or using SQL Agent.
 
