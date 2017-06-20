@@ -2,10 +2,10 @@
 
 ## Minimum requirements
 
-Latest patched version of Windows Server 2008 or newer
-Latest patched version of .Net Framework (3.5 SP1 or newer)
-SQL Server 2008 or newer (any edition)
-Patience and understanding for a pre v 1.0 project
+* Latest patched version of Windows Server 2008 or newer
+* Latest patched version of .Net Framework (3.5 SP1 or newer)
+* SQL Server 2008 or newer (any edition)
+* Patience and understanding for a pre v 1.0 project
 
 ## Pre-Installation
 
