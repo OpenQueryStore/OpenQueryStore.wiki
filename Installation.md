@@ -1,5 +1,12 @@
 ## Installing OQS
 
+## Minimum requirements
+
+Latest patched version of Windows Server 2008 or newer
+Latest patched version of .Net Framework (3.5 SP1 or newer)
+SQL Server 2008 or newer (any edition)
+Patience and understanding for a pre v 1.0 project
+
 ## Pre-Installation
 
 Before installing OQS, a decision must be made about the collection mode that should be usesd. OQS offers two different data collection modes: "Classic" and "Centralized"
