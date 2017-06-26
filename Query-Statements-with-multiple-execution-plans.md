@@ -1,1 +1,1 @@
-More info soon!
+The OpenQueryStore can detect query statements that used more than one execution plan during multiple executions of the same query statement. How this works will be described on this page soon!
