@@ -5,6 +5,7 @@
 * Latest patched version of Windows Server 2008 or newer
 * Latest patched version of .Net Framework (3.5 SP1 or newer)
 * SQL Server 2008 or newer (any edition)
+* SQL Server Management Studio 2016 or newer (For Custom Reports)
 * Patience and understanding for a pre v 1.0 project
 
 ## Pre-Installation
