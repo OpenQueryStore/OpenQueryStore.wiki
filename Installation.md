@@ -7,6 +7,7 @@
 * SQL Server 2008 or newer (any edition)
 * SQL Server Management Studio 2016 or newer (For Custom Reports)
 * Patience and understanding for a pre v 1.0 project
+* Systems using [FIPS-140-2 compliance](https://support.microsoft.com/en-us/help/955720/instructions-for-using-sql-server-2008-in-fips-140-2-compliant-mode) are **not** supported
 
 ## Pre-Installation
 
