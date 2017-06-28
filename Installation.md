@@ -34,7 +34,7 @@ Installing OQS is a simple process.
 
 1. If you have access to the internet you can just run the following line on a PowerShell console and it will download the most recent and stable version and put it on your Documents folder
 ```powershell
-Invoke-Expression (Invoke-WebRequest -UseBasicParsing https://raw.githubusercontent.com/OpenQueryStore/OpenQueryStore/master/Download.ps1)
+Invoke-Expression (Invoke-WebRequest -UseBasicParsing https://git.io/vQC60)
 ```
 
 2. On the same window paste the following line, change the values of `<Instance>`, `<dbName>` and `<path>` and we  will install it for you.
