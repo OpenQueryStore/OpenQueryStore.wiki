@@ -1,5 +1,7 @@
 ## Installing OQS
 
+If you experience any issue while trying to install OQS please let us know by raising an issue here on GitHub.
+
 ## Minimum requirements
 
 * Latest patched version of Windows Server 2008 or newer
@@ -26,8 +28,21 @@ Centralized mode is ideal for users who wish to have OQS collect query statistic
 The collection methods for centralized mode are: Service Broker for lightweight / minimal administration or SQL Agent (where available) for more active administration / control.
 
 ## Installation of OQS
-
 Installing OQS is a simple process. 
+
+### Automated
+
+1. If you have access to the internet you can just run the following line on a PowerShell console and it will download the most recent and stable version and put it on your Documents folder
+
+`Invoke-Expression (Invoke-WebRequest -UseBasicParsing https://raw.githubusercontent.com/OpenQueryStore/OpenQueryStore/master/Download.ps1)`
+
+2. On the same window paste the following line, change the values of `<Instance>`, `<dbName>` and `<path>` and we  will install it for you.
+
+`.\Install.ps1 -SqlInstance <Instance> -Database <dbName> -InstallationType Classic -CertificateBackupPath "<path>"`
+
+Note: If you do not have internet access you can copy all the files from other computer and then, on a PowerShell session navigate to your folder and just run the 2nd line of code.
+
+### Manual
 
 1. Open the appropriate installer (classic or centralized) in your favorite T-SQL editor.
 2. Connect to the SQL Server instance where you wish to install OQS.
@@ -48,3 +63,4 @@ The OQS Dashboard can be viewed directly from SSMS (2016 or 2017).
 3. Navigate to the location were you stored the OQS Dashboard .rdl and open it.
 4. The OQS Dashboard should open, if you get a error message make sure the OQS is installed and running on the database.
 
+Note: If you have used the automated installation we have put the .rdl file on the `Documents\SQL Server Management Studio\Custom Reports` folder.
