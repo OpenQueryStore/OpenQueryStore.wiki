@@ -7,7 +7,7 @@ If you experience any issue while trying to install OQS please let us know by ra
 * Latest patched version of Windows Server 2008 or newer
 * Latest patched version of .Net Framework (3.5 SP1 or newer)
 * SQL Server 2008 or newer (any edition)
-* SQL Server Management Studio 2016 or newer (For Custom Reports)
+* SQL Server Management Studio 16.x or newer (For Custom Reports)
 * Patience and understanding for a pre v 1.0 project
 * Systems using [FIPS-140-2 compliance](https://support.microsoft.com/en-us/help/955720/instructions-for-using-sql-server-2008-in-fips-140-2-compliant-mode) are **not** supported
 
