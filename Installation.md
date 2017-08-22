@@ -77,7 +77,7 @@ The remaining install_*.sql files need to be chosen depending on the scheduler m
 2. Create an appropriate schedule for the job
 3. You're done!
 
-OQS is now installed on your system, but will not actually start to collect data until you are ready (even if the Service Broker / SQL Agent Job is started. The next step is to ensure the settings are as you desire and then begin data collection.
+OQS is now installed on your system, but will not actually start to collect data until you are ready (even if the Service Broker / SQL Agent Job is started). The next step is to ensure the settings are as you desire and then begin data collection.
 
 Head over to the ["Setup" page](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Setup) for more details on the next steps.
 
