@@ -89,3 +89,5 @@ The OQS Dashboards can be viewed directly from SSMS (v16. or V17.).
 2. Right-click on a user database that has the OQS enabled and select "Reports - Custom Reports".
 3. Navigate to the location were you stored the .rdl files and open it.
 4. The OQS Dashboard should open, if you get a error message make sure the OQS is installed and running on the database.
+
+For more details on the dashboards, head over to the [dashboard page](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Reports)
