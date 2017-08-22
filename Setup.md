@@ -8,15 +8,16 @@ OQS is designed to require minimal configuration before it can be used, and has 
 
 The configuration information for OQS is stored in a single table: 
 
-> CREATE TABLE [oqs].[collection_metadata]
->     (
->         [command]             nvarchar (2000),         
->         [collection_interval] bigint         NOT NULL, 
->         [oqs_mode]            nvarchar (20)  NOT NULL, 
->         [oqs_classic_db]      nvarchar (128) NOT NULL, 
->         CONSTRAINT [chk_oqs_mode] CHECK ( [oqs_mode] IN ( N'classic', N'centralized' )),
->         [collection_active]   bit            NOT NULL
->     );
+` CREATE TABLE [oqs].[collection_metadata]`
+
+     (
+         [command]             nvarchar (2000),         
+         [collection_interval] bigint         NOT NULL, 
+         [oqs_mode]            nvarchar (20)  NOT NULL, 
+         [oqs_classic_db]      nvarchar (128) NOT NULL, 
+         CONSTRAINT [chk_oqs_mode] CHECK ( [oqs_mode] IN ( N'classic', N'centralized' )),
+         [collection_active]   bit            NOT NULL
+     );
 
 The "Command" column stores the data collection stored procedure call. OQS will call this data collection stored procedure in regular intervals to gather query runtime statistics and store them in the OQS.
 
