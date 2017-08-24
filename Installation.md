@@ -33,6 +33,8 @@ Service Broker can be chosen to control the scheduling of data collection and ba
 
 Service Broker allows for scheduling similar to that of "real" Query Store, in that no jobs are created and no job schedules are required - the scheduling and configuration is more tightly integrated into the target OQS database.
 
+> **IMPORTANT NOTICE: Service Broker scheduling requires Service Broker to be activated in the target database. This operation requires an exclusive database lock. The PowerShell installer will fail installation if this exclusive lock cannot be obtained. We therefore recommend that Service Broker is activated manually in the target database if it is also being used by other users/processes.**
+
 ### SQL Agent
 
 SQL Agent can be chosen for controlling the scheduling of data collection and background maintenance. This allows are more active administration of scheduling and is more "front and center" in a SQL Server instance with OQS installed on it.
