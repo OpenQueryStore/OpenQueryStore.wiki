@@ -53,8 +53,7 @@ Installing OQS is a simple process.
 
 2. Open a PowerShell console and navigate to the location of the unzipped files. Copying the command below change the values of `<Instance>`, `<dbName>` and `<path>` and OQS will be installed for you. (This example will install OQS in classic mode using Service Broker for scheduling)
 
-`.\Install.ps1 -SqlInstance <Instance> -Database <dbName> -OQSMode Classic -SchedulerType "Service Broker" -
-CertificateBackupPath "<path>"`
+`.\Install.ps1 -SqlInstance <Instance> -Database <dbName> -OQSMode Classic -SchedulerType "Service Broker" -CertificateBackupPath "<path>"`
 
 Note: If you do not have internet access you can copy all the files from other computer and then, on a PowerShell session navigate to your folder and just run the 2nd line of code.
 
