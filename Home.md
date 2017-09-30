@@ -7,3 +7,5 @@ This is where to find out a little bit more about the inner workings of the OQS 
 [Setup](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Setup)
 
 [Reports](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Reports)
+
+[Benign wait types](https://github.com/OpenQueryStore/OpenQueryStore/wiki/BenignWaits)
