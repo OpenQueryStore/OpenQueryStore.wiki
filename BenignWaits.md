@@ -62,3 +62,5 @@ WAIT_XTP_CKPT_CLOSE
 XE_DISPATCHER_JOI
 XE_DISPATCHER_WAIT
 XE_TIMER_EVENT
+
+If you are seeing other waits that you think are benign and should be masked from appearing in the wait stats output then please contact us.
