@@ -9,6 +9,7 @@ If you experience any issue while trying to install OQS please let us know by ra
 * SQL Server 2008 or newer (any edition)
 * SQL Server Management Studio 16.x or newer (For Custom Reports)
 * Systems using [FIPS-140-2 compliance](https://support.microsoft.com/en-us/help/955720/instructions-for-using-sql-server-2008-in-fips-140-2-compliant-mode) are **not** supported
+* PowerShell V3 (When running [automated setup](https://github.com/OpenQueryStore/OpenQueryStore/wiki/Installation/_edit#automated-setup-preferred-method))
 
 ## Pre-Installation
 
